@@ -7,6 +7,12 @@ including local geometry changes, and never scans archived or legacy folders.
 
 ## Rebuild
 
+The combined Bambu Studio files and print summary are in `output/main/`.
+Each design's editable `working.3mf` and `plates.yaml` sit beside its STL.
+Run `python working_3mf.py --slice` to regenerate and validate all print files.
+Clamshell layouts retain their production arrangement and selectable pieces.
+The print writer ignores zero-volume surface fragments in the source STL.
+
 Install `requirements-catalogue.txt` in the project's configured Python environment.
 The existing OOBB library must also be importable. OpenSCAD and Blender are required;
 use `OPENSCAD_EXE` and `BLENDER_EXE` when they are not on PATH. Native projects retain

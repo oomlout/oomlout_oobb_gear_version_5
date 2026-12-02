@@ -4,6 +4,7 @@
 /navigation_oobb/** text eol=lf
 *.png -text
 *.stl -text
+*.3mf binary
 
 # Keep provenance hashes stable across fresh clones and platforms.
 *.py -text

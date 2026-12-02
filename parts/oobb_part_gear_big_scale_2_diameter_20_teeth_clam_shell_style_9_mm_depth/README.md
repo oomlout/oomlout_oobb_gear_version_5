@@ -7,7 +7,7 @@ AI-generated images and instructions. Errors possible.
 
 Parametric OOBB gears in big and little scales, including standard, flange, clam-shell, bearing and bevel variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 ![CAD preview](3dpr_presentation.png)
 
@@ -724,7 +724,15 @@ url_chat: https://chatgpt.com/c/6a4463a3-18c8-83eb-843f-f5734536db50
 
 Choose the gear scale, tooth count, style and depth. The exported print layout may contain several components for a single variant.
 
-## Assembly
+### Print plates
 
-Use the selected variant’s geometry and metadata to check the mating gear, shaft and bearing requirements. Existing component-specific fit and bevel examples remain available.
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Gear Big Scale 2 Diameter 20 Teeth Clam Shell Style 9 Mm Depth | 2 | Print the supplied gear layout. |
+
+[Plate details (YAML)](plates.yaml)
 <!-- oobb-presentation:end -->

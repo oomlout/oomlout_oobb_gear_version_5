@@ -7,7 +7,7 @@ AI-generated images and instructions. Errors possible.
 
 Parametric OOBB gears in big and little scales, including standard, flange, clam-shell, bearing and bevel variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 ![CAD preview](../../../../../../../../../../parts/oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing/3dpr_presentation.png)
 
@@ -750,7 +750,15 @@ url_chat: https://chatgpt.com/c/6a447d5f-9c20-83ed-afbb-812435c9d779
 
 Choose the gear scale, tooth count, style and depth. The exported print layout may contain several components for a single variant.
 
-## Assembly
+### Print plates
 
-Use the selected variant’s geometry and metadata to check the mating gear, shaft and bearing requirements. Existing component-specific fit and bevel examples remain available.
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Bearing Style 9 Mm Depth 606 Bearing | 2 | Print the supplied gear layout. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing/plates.yaml)
 <!-- oobb-presentation:end -->

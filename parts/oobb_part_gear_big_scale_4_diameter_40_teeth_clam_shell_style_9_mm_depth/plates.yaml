@@ -1,0 +1,58 @@
+project: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 611c44e4a366d5e40ebf024580c1b20a0e7f8931276f465fdc488efe1941521a
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 37694320ef4d97849fb55d59f594bc9c2a1a7bef812c72d405ae8939ce7069f3
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+        - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+        - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 611c44e4a366d5e40ebf024580c1b20a0e7f8931276f465fdc488efe1941521a
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3687915
+    warnings: ''

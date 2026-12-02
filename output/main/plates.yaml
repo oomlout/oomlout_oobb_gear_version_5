@@ -1,0 +1,1189 @@
+project: OOBB gears
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 50
+files:
+- file: working.3mf
+  sha256: 621a5d51d471ae895c16afeca753a23c936d6bc819c124991cc2aa57155c2009
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_gear_big_scale_1_diameter_10_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 1 Diameter 10 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_1_diameter_10_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 901e5f61812ef41d524ba1952dd5d30b675ec2f3ba77f8f3f6217848b4053d69
+    objects:
+    - name: Oobb Part Gear Big Scale 1 Diameter 10 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_gear_big_scale_2_diameter_20_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_2_diameter_20_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - c168f5baf204f186367a989f76cb33a28cfa3cc6b0a2ab462abf08c9e7a5c6ff
+    objects:
+    - name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_gear_big_scale_2_diameter_20_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_2_diameter_20_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 156e55ad01b79a2c16d175204ac9377f7d9e0988d556d8be4f1546ed86153e1f
+    objects:
+    - name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Clam Shell Style 9 Mm Depth
+        - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Clam Shell Style 9 Mm Depth
+        - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_gear_big_scale_2_diameter_20_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Coupler Flange Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_2_diameter_20_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - ccfb3d255c08a2727583efbcb4491c953b16e30a409426e78ad0aaa1ec04da15
+    objects:
+    - name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Coupler Flange Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_gear_big_scale_2_diameter_20_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_2_diameter_20_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 4464e61af055f6581896a1833a41ae46f19d5d2e8811fd8474ee37cb2c9d1e64
+    objects:
+    - name: Oobb Part Gear Big Scale 2 Diameter 20 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - d09ad246de4a3cbee409582babf5f4b4c4c7d799c457dad1c90277c6ef5dfc9c
+    objects:
+    - name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - a73547d2206bf8c2dcf9cffbeffffc85c94150980ea7afbbcdcf5f5f7d375ab4
+    objects:
+    - name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_gear_big_scale_3_diameter_30_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_3_diameter_30_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - e7dce845b356077b4cf27a44c76f9097d868f979ce096d8c7e8162ac5605785a
+    objects:
+    - name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Clam Shell Style 9 Mm Depth
+        - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Clam Shell Style 9 Mm Depth
+        - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_gear_big_scale_3_diameter_30_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Coupler Flange Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_3_diameter_30_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 84744979ae82acdd8ada7db72be1c282414f839036ba52afb24d1a62994b2cd3
+    objects:
+    - name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Coupler Flange Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+- file: working_2.3mf
+  sha256: 2733afb6cce59ea5f5dcbfc75cffe7e6b28b2f945eaa533f22cf8dd4450e3b60
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_gear_big_scale_3_diameter_30_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_3_diameter_30_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 08c192073ff2f89032dc8c97a81e363535adf4e421433274fb33ef2d65ff82ea
+    objects:
+    - name: Oobb Part Gear Big Scale 3 Diameter 30 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - aa0f3458c0f959c94b39c8019da141cb34963cb04ca03fe662103476daf2eff8
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - f74fcda5aa213563e524efbf656663e884c8ecfdabd800819efed3aa79f9b125
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Bearing Style 9
+      Mm Depth 606 Bearing
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing/3dpr.stl
+    source_sha256:
+    - 70f9da4769f11357fa590bf8de4e9d8c3773607bbc2c572207666fa97bf8e12d
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Bearing Style
+        9 Mm Depth 606 Bearing - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Bearing Style
+        9 Mm Depth 606 Bearing - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 37694320ef4d97849fb55d59f594bc9c2a1a7bef812c72d405ae8939ce7069f3
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+        - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+        - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Coupler Flange Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - b4f8d4bf004e774609edf50e7d6d8f1890c3da9be6c78c2deec162caf7f7af27
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Coupler Flange Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_gear_big_scale_4_diameter_40_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_4_diameter_40_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - b55891c878ae804fa489a6057985304c470e9a2c21fd2724d9b96ea2ea68af72
+    objects:
+    - name: Oobb Part Gear Big Scale 4 Diameter 40 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 168cf6a9b61e920e2654eaa4b8199b3cf74ceb298fc08eeef2d5b6efb3ccf21f
+    objects:
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 3452105e30957576189562543cf35a5bbfa62719f43ceaef91fe8c4b013160d5
+    objects:
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+- file: working_3.3mf
+  sha256: 9914b49c7b645a2c9bc86edf993dc77849e5591cef2db81eb433d58321f2f37c
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_gear_big_scale_5_diameter_50_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing
+    name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style 9
+      Mm Depth 606 Bearing
+    source_stls:
+    - parts/oobb_part_gear_big_scale_5_diameter_50_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing/3dpr.stl
+    source_sha256:
+    - fd52fd66410e0d43c1466aaa61c81af77fafe0a4f3e943369e1769a2271babf2
+    objects:
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style
+        9 Mm Depth 606 Bearing - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style
+        9 Mm Depth 606 Bearing - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_gear_big_scale_5_diameter_50_teeth_clam_shell_bearing_style_9_mm_depth_6704_bearing
+    name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style 9
+      Mm Depth 6704 Bearing
+    source_stls:
+    - parts/oobb_part_gear_big_scale_5_diameter_50_teeth_clam_shell_bearing_style_9_mm_depth_6704_bearing/3dpr.stl
+    source_sha256:
+    - 02370a65e142723a6be719bc5fd08e67ba6bb758967d7b60cfb59bd916e33ff5
+    objects:
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 2
+      filament: 1
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 3
+      filament: 1
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print the supplied gear layout.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_gear_big_scale_5_diameter_50_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_5_diameter_50_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 4d6b0abb34d1232cfd3a1faca50125cf779a55557dbfebba101cb2fcb325a4f8
+    objects:
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Style 9 Mm Depth
+        - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Clam Shell Style 9 Mm Depth
+        - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_gear_big_scale_5_diameter_50_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_5_diameter_50_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - c43ae22eaf5006be09a8b4fbd1722c0aa346c171c604d9cdbedcb1865dff5a5a
+    objects:
+    - name: Oobb Part Gear Big Scale 5 Diameter 50 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 898fa31c3096817ca1094e97691c8bdc090826c45b41c558ed72cdd40887490e
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 26260e0311dea240c2f725779313a07806c08e3c81e6583130b99408feac8d17
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style 9
+      Mm Depth 606 Bearing
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_clam_shell_bearing_style_9_mm_depth_606_bearing/3dpr.stl
+    source_sha256:
+    - 152dd0fb61f54d0739d71a3cee1b1f39bf81019020e0a2bbebfea90b1a22d77f
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style
+        9 Mm Depth 606 Bearing - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style
+        9 Mm Depth 606 Bearing - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_clam_shell_bearing_style_9_mm_depth_6704_bearing
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style 9
+      Mm Depth 6704 Bearing
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_clam_shell_bearing_style_9_mm_depth_6704_bearing/3dpr.stl
+    source_sha256:
+    - 4a970d079bbe5f6e43c0f14bec4486d8d0344a5da3b24b65328b150e0c26838e
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 2
+      filament: 1
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 3
+      filament: 1
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Bearing Style
+        9 Mm Depth 6704 Bearing - piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print the supplied gear layout.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 88665a15d4af2e055b34fe5fb20bfa3c588ed8b6a1c2961c26fc7d32a8f4a749
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Style 9 Mm Depth
+        - piece 1
+      filament: 1
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Clam Shell Style 9 Mm Depth
+        - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+- file: working_4.3mf
+  sha256: 91325e6758bac2ce057f082a2e326939d49795ae34c7523e657f75de65ea22b1
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Coupler Flange Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 6387a0df783c324ac16fe9a772e66c6e2508305bd0f20a2173818c6ea4a92105
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Coupler Flange Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_gear_big_scale_6_diameter_60_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_big_scale_6_diameter_60_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 6a98899c5a6711fac86058591e9cf9ff4331a7275fabdc961b3cc470e43714de
+    objects:
+    - name: Oobb Part Gear Big Scale 6 Diameter 60 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_gear_little_scale_0_5_diameter_10_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 0 5 Diameter 10 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_0_5_diameter_10_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 790656a0cadb62393b8903e2be2e60aca780810f14fce34e7ff2fc099e2f8f7c
+    objects:
+    - name: Oobb Part Gear Little Scale 0 5 Diameter 10 Teeth Standard Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_gear_little_scale_1_5_diameter_30_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_1_5_diameter_30_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 758a3fa142aae39449edb3b8affadc3ae96caf2ef5a16f93ee77895f60d1ec0f
+    objects:
+    - name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_gear_little_scale_1_5_diameter_30_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Clam Shell Style 9 Mm
+      Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_1_5_diameter_30_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - a03a51324556d1ebee8594a636a58702011642afb8b9a0ec580bc2564fe34e57
+    objects:
+    - name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Clam Shell Style 9 Mm
+        Depth - piece 1
+      filament: 1
+    - name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Clam Shell Style 9 Mm
+        Depth - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_gear_little_scale_1_5_diameter_30_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Coupler Flange Style 6
+      Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_1_5_diameter_30_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 3403682ab35b71ced503997e290c393410ab8414b8b6752b4c93c33e728af47b
+    objects:
+    - name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Coupler Flange Style
+        6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_gear_little_scale_1_5_diameter_30_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_1_5_diameter_30_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 91c2da77ec9670482d96c2827c7ac3bad1d7a83aeea1b29aa6bb2da1e3bec6d1
+    objects:
+    - name: Oobb Part Gear Little Scale 1 5 Diameter 30 Teeth Standard Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_gear_little_scale_1_diameter_20_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 1 Diameter 20 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_1_diameter_20_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 62c2fccd0a82f10dd72a5a1edeb667eb9a3970ab781b2c9916f66962516a7b5e
+    objects:
+    - name: Oobb Part Gear Little Scale 1 Diameter 20 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_gear_little_scale_2_5_diameter_50_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_5_diameter_50_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - df80ef821b7d931f9248d593d43ff47182c2d6cc9e64d8ad23ee8fd68e893ea2
+    objects:
+    - name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+- file: working_5.3mf
+  sha256: a4769028c6d409edd60af9359d390c1ddf6e2dc6d9a23621d45fa456eb76a362
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_gear_little_scale_2_5_diameter_50_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_5_diameter_50_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 8fc32963f1f3174230bdae5734020aa27893e11be79baf40f937b1acb327f0f5
+    objects:
+    - name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_gear_little_scale_2_5_diameter_50_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Clam Shell Style 9 Mm
+      Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_5_diameter_50_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - ff2b78e194d9dcc36349aaa7b5762ef820261e21b3fb97016f4401cf8151691a
+    objects:
+    - name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Clam Shell Style 9 Mm
+        Depth - piece 1
+      filament: 1
+    - name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Clam Shell Style 9 Mm
+        Depth - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_gear_little_scale_2_5_diameter_50_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Coupler Flange Style 6
+      Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_5_diameter_50_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - bbf95494be1d9245bab744609de9d3ae3b679196a20b4150e3a742f55738fc13
+    objects:
+    - name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Coupler Flange Style
+        6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_gear_little_scale_2_5_diameter_50_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_5_diameter_50_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 27c34092da78defdf6f3c3c5a91988af3e7530385a4417aa9ce62ef98689ce63
+    objects:
+    - name: Oobb Part Gear Little Scale 2 5 Diameter 50 Teeth Standard Style 6 Mm
+        Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_gear_little_scale_2_diameter_40_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_diameter_40_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 374c092298bd5e5b7c74c5492aa45bc0852671a30b36ac5c2a6d41d847e5f873
+    objects:
+    - name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_gear_little_scale_2_diameter_40_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_diameter_40_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - b6d6b29cbd957215e037dfc298c8e7ef421b735f311e222da3525f0701ca36f3
+    objects:
+    - name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_gear_little_scale_2_diameter_40_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_diameter_40_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 4817bb5661d4ebb107a3f77093d5173e510bdf303b531ba75dd95995724fb49f
+    objects:
+    - name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Clam Shell Style 9 Mm
+        Depth - piece 1
+      filament: 1
+    - name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Clam Shell Style 9 Mm
+        Depth - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_gear_little_scale_2_diameter_40_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Coupler Flange Style 6 Mm
+      Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_diameter_40_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 59f1661aa30e194c696b54a9db8e5e4ce92190097f34acfa3095729716ba4041
+    objects:
+    - name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Coupler Flange Style 6
+        Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_gear_little_scale_2_diameter_40_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_2_diameter_40_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - d9fb784e86abf51ed4de7275b5032c4133248376211aea24849b8e52daa242fb
+    objects:
+    - name: Oobb Part Gear Little Scale 2 Diameter 40 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+- file: working_6.3mf
+  sha256: af2658acebdb55af0338d33d647cb0d258d659af394e57246bed06db8e49fe9c
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_gear_little_scale_3_diameter_60_teeth_bevel_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Bevel Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_3_diameter_60_teeth_bevel_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 8606fc77a3ee5c93e86390edfce0ae93edc06a5db68c10cd57987d5cf456f0f5
+    objects:
+    - name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Bevel Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_gear_little_scale_3_diameter_60_teeth_bevel_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Bevel Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_3_diameter_60_teeth_bevel_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - e6c5fc5be54c6d5937cc0c46d51b39744498f28d5e5cef92228c378925132f92
+    objects:
+    - name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Bevel Style 9 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_gear_little_scale_3_diameter_60_teeth_clam_shell_style_9_mm_depth
+    name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Clam Shell Style 9 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_3_diameter_60_teeth_clam_shell_style_9_mm_depth/3dpr.stl
+    source_sha256:
+    - 1e6bc94975eab1584c953f13a6d99c1590aa3193340e1a47a25ab44771e436af
+    objects:
+    - name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Clam Shell Style 9 Mm
+        Depth - piece 1
+      filament: 1
+    - name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Clam Shell Style 9 Mm
+        Depth - piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print the supplied gear layout.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_gear_little_scale_3_diameter_60_teeth_coupler_flange_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Coupler Flange Style 6 Mm
+      Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_3_diameter_60_teeth_coupler_flange_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - dce2c448b55c9f30e45de3a2d726f5414a7cad04e6826f67aa360db00d10bfa7
+    objects:
+    - name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Coupler Flange Style 6
+        Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_gear_little_scale_3_diameter_60_teeth_standard_style_6_mm_depth
+    name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Standard Style 6 Mm Depth
+    source_stls:
+    - parts/oobb_part_gear_little_scale_3_diameter_60_teeth_standard_style_6_mm_depth/3dpr.stl
+    source_sha256:
+    - 96d37d9890f2394b851b8fbaf0db8294004b71ad25edd70d9469020eb3d43eed
+    objects:
+    - name: Oobb Part Gear Little Scale 3 Diameter 60 Teeth Standard Style 6 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print the supplied gear layout.
+makerworld:
+  design_type: Original
+  model_name: OOBB gears
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB gears · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB gears · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB gears · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB gears · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB gears · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB gears · 46–50
+    description: Catalogue plates 46–50. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Parametric OOBB gears in big and little scales, including standard, flange,
+  clam-shell, bearing and bevel variants.
+slice_validation:
+- file: working.3mf
+  sha256: 621a5d51d471ae895c16afeca753a23c936d6bc819c124991cc2aa57155c2009
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 386504
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 763731
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1860475
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 991338
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 970554
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1301142
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1932410
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2539220
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1502060
+    warnings: ''
+- file: working_2.3mf
+  sha256: 2733afb6cce59ea5f5dcbfc75cffe7e6b28b2f945eaa533f22cf8dd4450e3b60
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1534177
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2105322
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2598045
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3510755
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3687979
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2419773
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2464406
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2916051
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3686338
+    warnings: ''
+- file: working_3.3mf
+  sha256: 9914b49c7b645a2c9bc86edf993dc77849e5591cef2db81eb433d58321f2f37c
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4527075
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5215960
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4700139
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3166165
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3913696
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5095511
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7159661
+    warnings: ''
+  - plate: 8
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7854344
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7341759
+    warnings: ''
+- file: working_4.3mf
+  sha256: 91325e6758bac2ce057f082a2e326939d49795ae34c7523e657f75de65ea22b1
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4896601
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4933664
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 477562
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 641209
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2433877
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1492517
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1641928
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 663573
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1577182
+    warnings: ''
+- file: working_5.3mf
+  sha256: a4769028c6d409edd60af9359d390c1ddf6e2dc6d9a23621d45fa456eb76a362
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1866090
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2896836
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2052242
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1995687
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1083533
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1320183
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3042999
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1989330
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1815812
+    warnings: ''
+- file: working_6.3mf
+  sha256: af2658acebdb55af0338d33d647cb0d258d659af394e57246bed06db8e49fe9c
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2004231
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2636681
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3709696
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2329011
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2290899
+    warnings: ''
